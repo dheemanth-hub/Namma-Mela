@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Namma Mela</string>
+    <string name="splash_tagline">Preserving Traditional Theater Digitally</string>
+    <string name="splash_subtitle">ನಮ್ಮ ಮೇಳ</string>
+    <string name="home_title">Namma Mela</string>
+    <string name="home_subtitle">Karnataka\'s Digital Theater Experience</string>
+    <string name="cast_title">Cast &amp; Crew</string>
+    <string name="booking_title">Book Tickets</string>
+    <string name="feedback_title">Audience Feedback</string>
+    <string name="btn_view_cast">View Cast</string>
+    <string name="btn_book_tickets">Book Tickets</string>
+    <string name="btn_feedback">Feedback</string>
+    <string name="btn_confirm_booking">Confirm Booking</string>
+    <string name="btn_submit_feedback">Submit Feedback</string>
+    <string name="label_your_name">Your Name</string>
+    <string name="label_your_feedback">Your Feedback</string>
+    <string name="label_your_rating">Your Rating</string>
+</resources>
